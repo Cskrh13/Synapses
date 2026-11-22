@@ -1,0 +1,1 @@
+{"date": "2026-11-22T13:10:47+01:00", "fichier": "H:\\GrandPlanificateur\\agents\\agent4.0\\documents\\test.pdf", "erreur": "RuntimeError('Ollama HTTP 400: {\"error\":\"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context length\"}')"}
