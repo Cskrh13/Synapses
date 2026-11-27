@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- SYNAPSES-AUTHOR: Cskrh13 / Vincent | © 2026 -->
+<meta name="author" content="Cskrh13 / Vincent">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comment utiliser l'espace Besoins éducatifs particuliers — Synapses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1E2A4A;--bg:#F6F5F1;--panel:#fff;--line:#DEDBD2;--ink:#20242E;--soft:#5B5F6B;--sky:#2E5EAA;--accent:#B5502E;--ok:#2A7F72;--radius:10px;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.55;}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;margin:0 0 8px;letter-spacing:-.01em;}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);margin:0 0 6px;}
+header{background:var(--navy);border-bottom:3px solid var(--sky);position:sticky;top:0;z-index:20;}
+.top{max-width:1000px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;}
+.top a{color:#D9E0F2;text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:6px;}
+.top a:hover{background:rgba(255,255,255,.1);color:#fff;}
+.top .brand{color:#fff;font-family:'Fraunces',serif;font-weight:600;font-size:17px;padding-left:0;}
+.top .coffre{background:rgba(181,80,46,.18);border:1px solid rgba(181,80,46,.45);color:#fff;}
+main{max-width:860px;margin:0 auto;padding:34px 24px 80px;}
+h1{font-size:32px;line-height:1.15;}
+.lead{color:var(--soft);font-size:16px;max-width:680px;margin:10px 0 0;}
+.cta{display:inline-block;margin-top:18px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:10px 18px;border-radius:8px;}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin:26px 0;}
+.box h2{font-size:19px;}
+.box ul{margin:8px 0 0;padding-left:20px;font-size:14.5px;}
+.box li{margin:4px 0;}
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:10px;}
+.start a{display:block;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13.5px;color:var(--ink);text-decoration:none;}
+.start a:hover{border-color:var(--sky);}
+.start b{display:block;color:var(--sky);margin-bottom:2px;}
+.phase{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:38px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px;}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:14px;}
+.num{width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Fraunces',serif;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.step.opt .num{background:#fff;color:var(--soft);border:2px dashed var(--line);}
+.step h3{font-size:18px;margin-bottom:2px;}
+.where{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--sky);margin:0 0 8px;}
+.step p{margin:6px 0;font-size:14.5px;}
+.step ol,.step ul{margin:6px 0;padding-left:20px;font-size:14.5px;}
+.step li{margin:3px 0;}
+.get{background:#EEF6F4;border-left:3px solid var(--ok);padding:8px 12px;border-radius:0 6px 6px 0;font-size:13.5px;margin-top:10px;}
+.tip{background:#FFF7ED;border-left:3px solid #D9A55B;padding:8px 12px;border-radius:0 6px 6px 0;font-size:13.5px;margin-top:10px;color:#6b4410;}
+.ex{background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:9px 12px;font-size:13.5px;margin-top:10px;}
+.ex b{font-weight:600;}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;background:#E9EDF7;color:var(--sky);margin-left:6px;vertical-align:middle;}
+.loop{background:var(--navy);color:#fff;border-radius:var(--radius);padding:18px 22px;margin:26px 0;}
+.loop h2{color:#fff;font-size:19px;}.loop p{margin:6px 0;color:#D9E0F2;font-size:14.5px;}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0;font-size:14px;}
+summary{cursor:pointer;font-weight:600;}
+details p{margin:8px 0 0;color:var(--soft);}
+@media(max-width:600px){.step{grid-template-columns:1fr;}h1{font-size:26px;}}
+</style>
+</head>
+<body>
+<header><div class="top">
+  <a class="brand" href="../index.html">Synapses</a>
+  <span><a href="../index.html">Accueil</a> <a class="coffre" href="coffre.html">🔒 Ouvrir l'espace</a></span>
+</div></header>
+
+<main>
+  <p class="eyebrow">Synapses · Mode d'emploi</p>
+  <h1>De l'observation d'un élève aux adaptations : le cheminement pas à pas</h1>
+  <p class="lead">Cet espace vous aide à passer de ce que vous voyez en classe (« il n'arrive pas à copier au tableau ») à des adaptations concrètes, choisies et testées par vous. Vous n'avez besoin ni de connaître l'IA, ni de connaître la méthode du site : suivez les étapes dans l'ordre.</p>
+  <a class="cta" href="coffre.html">Commencer maintenant →</a>
+
+  <div class="box">
+    <h2>Le principe en une phrase</h2>
+    <p style="margin:0;font-size:14.5px;">Je <b>décris</b> ce que j'observe → le site m'aide à en dégager des <b>besoins</b> → je choisis des <b>adaptations</b> → je les <b>teste</b> et je note le résultat. C'est toujours vous qui décidez : rien n'est enregistré sans votre validation.</p>
+  </div>
+
+  <div class="box">
+    <h2>Où en suis-je ? Je vais directement à…</h2>
+    <div class="start">
+      <a href="#e1"><b>Je n'ai encore rien fait</b>Étape 1 : créer mon fichier</a>
+      <a href="#e3"><b>J'ai un élève en tête</b>Étape 3 : noter une observation</a>
+      <a href="#e5"><b>J'ai déjà des observations</b>Étape 5 : obtenir besoins et adaptations</a>
+      <a href="#e8"><b>Je veux juste retrouver mon travail</b>Étape 1 : ouvrir mon fichier</a>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>À savoir avant de commencer</h2>
+    <ul>
+      <li><b>Confidentialité :</b> vos données restent dans votre navigateur. Elles n'existent que dans l'onglet ouvert tant que vous n'avez pas <b>sauvegardé</b> : fermer l'onglet sans sauvegarder = tout perdre.</li>
+      <li><b>L'IA est facultative :</b> toute la démarche fonctionne sans elle. Si vous l'utilisez, c'est par copier/coller vers un chat de votre choix, sans clé ni compte à configurer, et avec un texte <b>anonymisé</b> (jamais de nom, d'âge, d'école ou de classe).</li>
+      <li><b>Pas de nom obligatoire :</b> un identifiant du type <code>ELEVE-0042</code> suffit. Le prénom et le nom sont optionnels.</li>
+    </ul>
+  </div>
+
+  <div class="phase">Phase A · Installer</div>
+
+  <section class="step" id="e1"><div class="num">1</div><div>
+    <h3>Créer (ou rouvrir) mon fichier de suivi</h3>
+    <p class="where">Onglet « 1 · Ouvrir »</p>
+    <ul>
+      <li><b>Première fois :</b> je choisis le dispositif (ULIS, UPE2A, SEGPA, classe ordinaire avec inclusion…), puis « Créer mon fichier de suivi ».</li>
+      <li><b>Les fois suivantes :</b> je sélectionne mon fichier <code>.synapses</code> et je saisis mon mot de passe, puis « Ouvrir mon fichier ».</li>
+    </ul>
+    <div class="get"><b>Résultat :</b> en haut de la page, l'indicateur affiche « Coffre ouvert ». Je peux commencer.</div>
+    <div class="tip">Un fichier = en général une classe ou un dispositif pour une année. Ne le déposez jamais dans le dépôt GitHub du site.</div>
+  </div></section>
+
+  <section class="step" id="e2"><div class="num">2</div><div>
+    <h3>Ajouter un élève</h3>
+    <p class="where">Onglet « 2 · Observations » → colonne « Élèves » → « + Nouvel élève »</p>
+    <p>Le site pose quelques questions : identifiant (ex. <code>ELEVE-0042</code>), puis nom, prénom, âge et classe, tous optionnels. Je clique ensuite sur l'élève dans la liste pour ouvrir sa fiche.</p>
+    <div class="get"><b>Résultat :</b> la fiche de l'élève s'affiche, avec 7 onglets : Observations, Besoins, Adaptations, Objectifs, Parcours, Analyse &amp; IA, Équivalence.</div>
+    <div class="tip">Pour les copies d'écran ou le travail partagé, préférez un identifiant sans nom.</div>
+  </div></section>
+
+  <div class="phase">Phase B · Observer</div>
+
+  <section class="step" id="e3"><div class="num">3</div><div>
+    <h3>Noter une observation</h3>
+    <p class="where">Fiche élève → onglet « Observations »</p>
+    <ol>
+      <li>Je choisis un <b>domaine</b> : Affectif, Social, Cognitif, Sensorimoteur, ou une discipline (Mathématiques, Français).</li>
+      <li>Je décris la <b>situation observée</b> (seul champ obligatoire) : un fait précis, daté, dans un contexte.</li>
+      <li>Si je le sais, je précise la <b>difficulté</b>, l'<b>hypothèse de besoin</b> et l'<b>adaptation proposée</b>, via les listes ou en texte libre.</li>
+      <li>« Enregistrer l'observation ».</li>
+    </ol>
+    <div class="ex"><b>Exemple.</b> Situation : « En dictée, il s'arrête après chaque mot et regarde ses voisins. » Difficulté : mémoire de travail. Besoin : consignes découpées. Adaptation : dictée par groupes de mots.</div>
+    <div class="get"><b>Résultat :</b> l'observation apparaît dans le tableau, avec sa date.</div>
+    <div class="tip">Décrivez ce que vous voyez, pas ce que vous en concluez (« n'a pas copié la ligne 3 » plutôt que « ne fait aucun effort »). Si vous hésitez sur difficulté ou besoin, laissez-les vides : l'étape suivante est là pour ça.</div>
+  </div></section>
+
+  <section class="step" id="e4"><div class="num">4</div><div>
+    <h3>Répéter sur quelques semaines</h3>
+    <p>Une observation isolée ne suffit pas à conclure. Visez <b>3 à 5 observations</b>, dans des domaines ou des moments différents, avant de passer à l'analyse. Un même besoin qui revient est un signal fort.</p>
+  </div></section>
+
+  <div class="phase">Phase C · Analyser et décider</div>
+
+  <section class="step" id="e5"><div class="num">5</div><div>
+    <h3>Lire la synthèse de mes observations</h3>
+    <p class="where">Fiche élève → onglet « Analyse &amp; IA »</p>
+    <p>L'onglet rassemble tout ce que vous avez saisi, sans rien modifier :</p>
+    <ul>
+      <li><b>Besoins compilés</b> : les besoins qui ressortent de vos observations, avec leur nombre d'occurrences (×3 = noté trois fois).</li>
+      <li><b>Adaptations compilées</b> : celles que vous avez proposées ou utilisées.</li>
+      <li><b>Parcours de compétences proposé</b> : des objectifs possibles, avec les « adaptations utiles » associées. Le bouton <b>« Retenir cet objectif »</b> ajoute un objectif à la fiche de l'élève.</li>
+    </ul>
+    <div class="get"><b>Résultat :</b> je vois quels besoins reviennent le plus et quelles adaptations ont déjà été envisagées. Je m'en sers à l'étape 7 pour construire ma liste.</div>
+  </div></section>
+
+  <section class="step opt" id="e6"><div class="num">6</div><div>
+    <h3>Demander un avis à une IA <span class="badge">Facultatif</span></h3>
+    <p class="where">Onglet « Analyse &amp; IA » → « Mobiliser une IA (anonymisée) »</p>
+    <ol>
+      <li>Je clique sur « 📋 Copier le prompt anonymisé ».</li>
+      <li>Je le colle dans le chat IA de mon choix et j'attends la réponse.</li>
+      <li>Je colle la réponse dans la zone prévue du site.</li>
+      <li>Je relis les <b>hypothèses de besoins</b>, <b>adaptations suggérées</b> et <b>objectifs suggérés</b>. Je clique sur <b>« Retenir »</b> uniquement devant ce qui me semble juste : rien n'est ajouté sans ce clic.</li>
+    </ol>
+    <div class="tip">L'IA fait des suggestions, pas des diagnostics. Vous connaissez l'élève, pas elle : écartez sans hésiter ce qui ne colle pas.</div>
+  </div></section>
+
+  <section class="step" id="e7"><div class="num">7</div><div>
+    <h3>Construire ma liste de besoins et d'adaptations</h3>
+    <p class="where">Fiche élève → onglets « Besoins », « Adaptations », « Objectifs »</p>
+    <p>C'est ici que je finalise. En m'appuyant sur la synthèse de l'étape 5 (et sur ce que j'ai retenu avec l'IA, le cas échéant) :</p>
+    <ol>
+      <li>Onglet <b>Besoins</b> : « + Ajouter un besoin » pour chaque besoin que je confirme.</li>
+      <li>Onglet <b>Adaptations</b> : « + Ajouter une adaptation » pour chaque adaptation que je veux mettre en place.</li>
+      <li>Je peux à tout moment modifier (✎) ou supprimer (🗑) un élément, y compris ceux ajoutés depuis l'IA.</li>
+    </ol>
+    <div class="get"><b>Résultat :</b> la liste finale des adaptations de l'élève, validée par vous. C'est le but du parcours.</div>
+    <div class="tip">Pour un bilan avec le niveau scolaire estimé, l'onglet « Équivalence » le propose (texte modifiable à la main, lui aussi).</div>
+  </div></section>
+
+  <div class="phase">Phase D · Conserver et utiliser</div>
+
+  <section class="step" id="e8"><div class="num">8</div><div>
+    <h3>Sauvegarder, puis imprimer si besoin</h3>
+    <p class="where">Onglet « 4 · Sauvegarder » · bouton « ⭳ Fiche PDF » sur la fiche élève</p>
+    <ul>
+      <li><b>Sauvegarder :</b> je choisis un mot de passe (nouveau fichier) et un nom, puis « Sauvegarder mon fichier ». Je range le fichier sur une clé USB ou un disque local.</li>
+      <li><b>Fiche PDF :</b> bouton en haut de la fiche élève (ou « Toutes les fiches » dans la liste) pour imprimer ou partager un résumé.</li>
+      <li><b>Emploi du temps :</b> onglet « 3 · Emploi du temps » pour retrouver où l'élève doit être, quand et avec qui, à partir des affectations faites dans « Planning — Gestion ».</li>
+    </ul>
+    <div class="tip">Sauvegardez <b>à chaque séance de travail</b>. Le site ne conserve rien tout seul.</div>
+  </div></section>
+
+  <div class="loop">
+    <h2>Et ensuite ? Une boucle, pas une ligne droite</h2>
+    <p>Une adaptation est une hypothèse : je l'essaie en classe, puis je reviens dans « Observations » pour noter l'<b>adaptation utilisée</b> et son <b>résultat</b> (bouton « Éditer » sur l'observation). Si elle marche, je la garde. Sinon, j'en retiens une autre.</p>
+    <p>Reprenez la boucle par l'étape 3 aussi souvent que nécessaire au fil de l'année.</p>
+  </div>
+
+  <h2>Petit lexique</h2>
+  <details><summary>Coffre / fichier .synapses</summary><p>Votre classeur chiffré, protégé par un mot de passe. Il contient tous vos élèves et se conserve sur votre support personnel.</p></details>
+  <details><summary>ULIS, UPE2A, SEGPA, PAP</summary><p>Dispositifs et plans d'accompagnement de l'école inclusive. Le choix du dispositif à la création du fichier sert uniquement à donner du contexte à l'atelier IA.</p></details>
+  <details><summary>Domaines affectif, social, cognitif, sensorimoteur</summary><p>Quatre grands champs d'observation qui ne sont pas disciplinaires (émotions, relations aux autres, apprentissages et attention, motricité et perception). Les domaines Mathématiques et Français, eux, se rattachent aux compétences du programme.</p></details>
+  <details><summary>Instantané daté</summary><p>Une photo, à une date donnée, du parcours proposé, pour garder la trace de son évolution (onglet « Parcours »).</p></details>
+  <details><summary>Anonymisé</summary><p>Le texte envoyé à l'IA ne contient ni nom, ni identifiant, ni âge, ni établissement, ni classe.</p></details>
+
+  <a class="cta" href="coffre.html">Ouvrir mon espace →</a>
+</main>
+</body>
+</html>
