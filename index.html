@@ -164,6 +164,9 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
   .section{padding:48px 20px;}
   .section h2{font-size:26px;}
 }
+
+/* Liens vers des pages en développement (voir DvpSynapses) */
+.lien-desactive{opacity:.5;pointer-events:none;cursor:not-allowed;text-decoration:none!important;filter:grayscale(.6);}
 </style>
 </head>
 <body>
@@ -196,9 +199,9 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
         <summary>Préparer l'année</summary>
         <div class="nav-dropdown-menu">
           <div class="menu-label">Programmation pédagogique</div>
-          <a href="Programmation/sequences.html">Ma programmation</a>
-          <a href="Programmation/planning-gestion.html">Mon emploi du temps</a>
-          <a href="Programmation/generateur-sequences-projet.html">Créer une séquence</a>
+          <a  class="lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Ma programmation</a>
+          <a  class="lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Mon emploi du temps</a>
+          <a  class="lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Créer une séquence</a>
         </div>
       </details>
       <details class="nav-dropdown">
@@ -230,9 +233,10 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
       <h1>Un bureau pédagogique pour piloter votre année</h1>
       <p class="lead">Synapses relie le référentiel des programmes, la programmation annuelle, les séquences, les séances et le cahier journal dans un seul environnement cohérent. Cette page vous guide, étape par étape, dans la prise en main des outils.</p>
       <div class="hero-cta">
-        <a class="btn primary" href="Programmation/planning-gestion.html">Commencer par mes classes →</a>
+        <a class="btn primary lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Commencer par mes classes →</a>
         <a class="btn" href="ref-competences.html">Explorer le référentiel</a>
       </div>
+      <p class="lead" style="font-size:14px;margin-top:18px"><strong>À venir :</strong> la préparation de l'année (programmation, emploi du temps, cahier journal) est en cours de refonte et sera rouverte dès qu'elle sera fiable. Le référentiel, la cartographie, la bibliothèque et la veille pédagogique sont disponibles dès maintenant.</p>
       <div class="hero-meta">
         <span class="pill">Projet non institutionnel</span>
         <span class="pill">Cycle 2 · Cycle 3 · ULIS</span>
@@ -255,7 +259,7 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
           <span class="step-tag">Étape 1 · Fondations</span>
           <h3>Configurer mes classes et mon emploi du temps</h3>
           <p>Déclarez vos classes (niveau, couleur), vos grilles horaires, vos récréations et, si besoin, votre organisation ULIS. C'est la base sur laquelle s'appuient toutes les autres pages.</p>
-          <a class="step-link" href="Programmation/planning-gestion.html">Ouvrir « Planning — Gestion » →</a>
+          <a class="step-link lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Ouvrir « Planning — Gestion » →</a>
         </div>
       </div>
       <div class="step">
@@ -271,7 +275,7 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
           <span class="step-tag">Étape 3 · Programmation</span>
           <h3>Construire mes séquences et mes séances</h3>
           <p>Créez vos séquences, positionnez-les sur les 36 semaines de l'année, puis détaillez chaque séance (objectif, déroulé, différenciation).</p>
-          <a class="step-link" href="Programmation/sequences.html">Ouvrir « Ma programmation » →</a>
+          <a class="step-link lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Ouvrir « Ma programmation » →</a>
         </div>
       </div>
       <div class="step">
@@ -279,7 +283,7 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
           <span class="step-tag">Étape 4 · Vision globale</span>
           <h3>Visualiser mon année et ma semaine</h3>
           <p>Retrouvez vos grilles horaires et vos séances positionnées sur la semaine, classe par classe, pour vérifier la cohérence de votre organisation.</p>
-          <a class="step-link" href="Programmation/planning-affichage.html">Ouvrir « Mon emploi du temps » →</a>
+          <a class="step-link lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Ouvrir « Mon emploi du temps » →</a>
         </div>
       </div>
       <div class="step">
@@ -287,7 +291,7 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
           <span class="step-tag">Étape 5 · Quotidien</span>
           <h3>Tenir mon cahier journal au jour le jour</h3>
           <p>Le cahier journal reprend automatiquement les séances déjà préparées pour la journée, à compléter ou ajuster selon le réel de la classe.</p>
-          <a class="step-link" href="Programmation/planning-jour.html">Ouvrir le cahier journal →</a>
+          <a class="step-link lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Ouvrir le cahier journal →</a>
         </div>
       </div>
       <div class="step">
@@ -320,27 +324,27 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
         <p>Une carte interactive en 3D reliant compétences, séquences et séances entre elles.</p>
         <span class="tc-arrow">Ouvrir →</span>
       </a>
-      <a class="tool-card" href="Programmation/sequences.html" style="--dcolor:#2A7F72;">
+      <a class="tool-card lien-desactive" style="--dcolor:#2A7F72;" aria-disabled="true" tabindex="-1" title="En cours de développement">
         <h3>Ma programmation<span class="badge">Séquences</span></h3>
         <p>Créer, positionner sur l'année et détailler vos séquences et vos séances.</p>
         <span class="tc-arrow">Ouvrir →</span>
       </a>
-      <a class="tool-card" href="Programmation/generateur-sequences-projet.html" style="--dcolor:#2A7F72;">
+      <a class="tool-card lien-desactive" style="--dcolor:#2A7F72;" aria-disabled="true" tabindex="-1" title="En cours de développement">
         <h3>Créer une séquence<span class="badge">Séquences</span></h3>
         <p>Un générateur pas-à-pas pour démarrer une nouvelle séquence de programmation.</p>
         <span class="tc-arrow">Ouvrir →</span>
       </a>
-      <a class="tool-card" href="Programmation/planning-gestion.html" style="--dcolor:#2E5EAA;">
+      <a class="tool-card lien-desactive" style="--dcolor:#2E5EAA;" aria-disabled="true" tabindex="-1" title="En cours de développement">
         <h3>Mes classes &amp; emploi du temps<span class="badge">Planning</span></h3>
         <p>Déclarer vos classes, vos grilles horaires, vos récréations et votre organisation ULIS.</p>
         <span class="tc-arrow">Ouvrir →</span>
       </a>
-      <a class="tool-card" href="Programmation/planning-affichage.html" style="--dcolor:#2E5EAA;">
+      <a class="tool-card lien-desactive" style="--dcolor:#2E5EAA;" aria-disabled="true" tabindex="-1" title="En cours de développement">
         <h3>Mon emploi du temps<span class="badge">Planning</span></h3>
         <p>La vue semaine de vos classes, avec les séances déjà positionnées.</p>
         <span class="tc-arrow">Ouvrir →</span>
       </a>
-      <a class="tool-card" href="Programmation/planning-jour.html" style="--dcolor:#B5871E;">
+      <a class="tool-card lien-desactive" style="--dcolor:#B5871E;" aria-disabled="true" tabindex="-1" title="En cours de développement">
         <h3>Cahier journal<span class="badge">Quotidien</span></h3>
         <p>La préparation du jour, pré-remplie à partir de votre programmation.</p>
         <span class="tc-arrow">Ouvrir →</span>
@@ -370,9 +374,9 @@ footer{background:var(--navy);color:#B9C6E5;padding:40px 24px 28px;margin-top:20
     </div>
     <div class="status-grid">
       <div class="status-card ok"><h4><span class="sc-dot"></span>Référentiel &amp; cartographie</h4><p>Consultation, recherche et carte 3D des compétences.</p></div>
-      <div class="status-card ok"><h4><span class="sc-dot"></span>Programmation des séquences</h4><p>Création, positionnement sur l'année et détail des séances.</p></div>
-      <div class="status-card wip"><h4><span class="sc-dot"></span>Emploi du temps &amp; récréations</h4><p>Affichage multi-classes en cours d'ajustement sur certains écrans.</p></div>
-      <div class="status-card wip"><h4><span class="sc-dot"></span>Cahier journal</h4><p>Génération automatique à partir des séances, en cours de finalisation.</p></div>
+      <div class="status-card wip"><h4><span class="sc-dot"></span>Programmation des séquences</h4><p>En refonte : temporairement indisponible.</p></div>
+      <div class="status-card wip"><h4><span class="sc-dot"></span>Emploi du temps &amp; récréations</h4><p>En refonte : temporairement indisponible.</p></div>
+      <div class="status-card wip"><h4><span class="sc-dot"></span>Cahier journal</h4><p>En refonte : temporairement indisponible.</p></div>
     </div>
     <p style="margin-top:18px;"><a href="feedback/maintenance.html" style="color:var(--accent-sky);font-weight:600;text-decoration:none;">Voir l'état détaillé du site →</a> · <a href="feedback/feedback.html" style="color:var(--accent-sky);font-weight:600;text-decoration:none;">Signaler un problème →</a></p>
   </section>

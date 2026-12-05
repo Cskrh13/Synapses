@@ -128,6 +128,9 @@ header.site-header{position:relative;z-index:20;flex:0 0 auto;background:var(--n
   .zoombar{bottom:8px}
   #panel{right:8px;top:8px;width:calc(100vw - 16px)}
 }
+
+/* Liens vers des pages en développement (voir DvpSynapses) */
+.lien-desactive{opacity:.5;pointer-events:none;cursor:not-allowed;text-decoration:none!important;filter:grayscale(.6);}
 </style>
 </head>
 <body>
@@ -142,7 +145,7 @@ header.site-header{position:relative;z-index:20;flex:0 0 auto;background:var(--n
         <span class="bottom">Cartographie des compétences</span>
       </span>
     </a>
-    <a id="backProgramming" class="btn-back" href="Programmation/sequences.html">← Retour à la programmation</a>
+    <a id="backProgramming" class="btn-back lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">← Retour à la programmation</a>
   </div>
 </header>
 
@@ -801,7 +804,7 @@ function showPanel(node){
       <div class="section"><h4>Séquences liées (chargées à l'instant)</h4>${linkedSeqs.length?linkedSeqs.map(s=>`<div class="item linkedItem" data-s="${esc(s.id)}">${esc(s.titre||s.id)} — ${s.seances?.length||0} séance(s)</div>`).join(""):"<div class='item'>Aucune séquence rattachée par competence_id.</div>"}</div>
       <div class="section"><h4>Prérequis explicitement déclarés</h4>${pre.length?pre.map(id=>`<div class="item linkedItem" data-c="${esc(id)}">${esc(byId.get(id)?.intitule||id)}</div>`).join(""):"<div class='item'>Aucun prérequis déclaré.</div>"}</div>
       <div class="section"><h4>Compétences qui en dépendent</h4>${after.length?after.map(x=>`<div class="item linkedItem" data-c="${esc(x.id)}">${esc(x.intitule)}</div>`).join(""):"<div class='item'>Aucune relation déclarée.</div>"}</div>
-      <a class="panelAction" href="Programmation/sequences.html?competence=${encodeURIComponent(c?.id||"")}">Ouvrir dans la programmation</a>`;
+      <a class="panelAction lien-desactive" aria-disabled="true" tabindex="-1" title="En cours de développement">Ouvrir dans la programmation</a>`;
   }else if(node.type==="sequence"){
     const s=seqById(node.ref);
     html=`<span class="tag">Séquence · ${esc(s?.niveau)}</span><h2>${esc(s?.titre)}</h2><div class="meta">${esc(s?.discipline)} · ${esc(s?.domaine)}</div>`;
